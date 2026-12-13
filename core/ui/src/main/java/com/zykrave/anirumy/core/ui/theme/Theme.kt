@@ -62,13 +62,42 @@ fun AniHyouTheme(
         )
     }
 
-    val finalColorScheme = if (darkTheme) {
-        colorScheme.copy(
-            surfaceContainer = Color(0xFF1C1D2C),
-            surfaceContainerHigh = Color(0xFF2A2B3D),
+    val finalColorScheme = when {
+        darkTheme && blackColors -> colorScheme.copy(
+            background = Color(0xFF000000),
+            surface = Color(0xFF000000),
+            surfaceDim = Color(0xFF000000),
+            surfaceContainerLowest = Color(0xFF000000),
+            surfaceContainerLow = Color(0xFF0B0A09),
+            surfaceContainer = Color(0xFF0B0A09),
+            surfaceContainerHigh = Color(0xFF14120F),
+            surfaceContainerHighest = Color(0xFF26231E),
+            surfaceBright = Color(0xFF26231E),
+            surfaceVariant = Color(0xFF26231E),
+            outlineVariant = Color(0xFF26231E),
+            onBackground = Color(0xFFF2EBDD),
+            onSurface = Color(0xFFF2EBDD),
+            onSurfaceVariant = Color(0xFFA39A8B),
         )
-    } else {
-        colorScheme.copy(
+
+        darkTheme -> colorScheme.copy(
+            background = Color(0xFF171512),
+            surface = Color(0xFF171512),
+            surfaceDim = Color(0xFF171512),
+            surfaceContainerLowest = Color(0xFF171512),
+            surfaceContainerLow = Color(0xFF1F1C18),
+            surfaceContainer = Color(0xFF1F1C18),
+            surfaceContainerHigh = Color(0xFF26221D),
+            surfaceContainerHighest = Color(0xFF34302A),
+            surfaceBright = Color(0xFF34302A),
+            surfaceVariant = Color(0xFF34302A),
+            outlineVariant = Color(0xFF34302A),
+            onBackground = Color(0xFFF2EBDD),
+            onSurface = Color(0xFFF2EBDD),
+            onSurfaceVariant = Color(0xFFA39A8B),
+        )
+
+        else -> colorScheme.copy(
             background = Color(0xFFF2EBDD),
             surface = Color(0xFFF2EBDD),
             surfaceBright = Color(0xFFFBF8F1),
