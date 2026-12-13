@@ -18,6 +18,7 @@ import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items as lazyGridItems
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
@@ -126,16 +127,49 @@ fun GalleryScreen() {
                             )
                         }
                         uiState.images.isEmpty() -> {
-                            Text(
-                                text = if (uiState.source == GallerySource.COMING_SOON) {
-                                    "Coming soon... the developer is lazy \uD83D\uDE05"
-                                } else {
-                                    "No images yet"
-                                },
-                                modifier = Modifier.align(Alignment.Center),
-                                textAlign = androidx.compose.ui.text.style.TextAlign.Center,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
+                            when {
+                                uiState.source == GallerySource.COMING_SOON -> {
+                                    Text(
+                                        text = "Coming soon... the developer is lazy \uD83D\uDE05",
+                                        modifier = Modifier.align(Alignment.Center),
+                                        textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                                    )
+                                }
+                                uiState.error != null -> {
+                                    Column(
+                                        modifier = Modifier
+                                            .align(Alignment.Center)
+                                            .padding(horizontal = 24.dp),
+                                        horizontalAlignment = Alignment.CenterHorizontally,
+                                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                                    ) {
+                                        Text(
+                                            text = "Could not load images",
+                                            textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+                                            style = MaterialTheme.typography.titleMedium,
+                                        )
+                                        Text(
+                                            text = uiState.error.orEmpty(),
+                                            textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                        )
+                                        Button(
+                                            onClick = { viewModel.onCategorySelected(uiState.category) }
+                                        ) {
+                                            Text(text = "Retry")
+                                        }
+                                    }
+                                }
+                                else -> {
+                                    Text(
+                                        text = "No images yet",
+                                        modifier = Modifier.align(Alignment.Center),
+                                        textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                                    )
+                                }
+                            }
                         }
                         else -> {
                             LazyVerticalGrid(

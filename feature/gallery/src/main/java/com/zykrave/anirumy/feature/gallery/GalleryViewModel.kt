@@ -8,6 +8,7 @@ import com.zykrave.anirumy.feature.gallery.data.repository.GalleryRepository
 import com.zykrave.anirumy.feature.gallery.data.repository.GallerySource
 import com.zykrave.anirumy.feature.gallery.data.repository.categories
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
@@ -17,6 +18,8 @@ class GalleryViewModel(
 ) : UiStateViewModel<GalleryUiState>() {
 
     override val initialState = GalleryUiState()
+
+    private var fetchJob: Job? = null
 
     init {
         fetchImages(initialState.source, initialState.category)
@@ -60,8 +63,11 @@ class GalleryViewModel(
     }
 
     private fun fetchImages(source: GallerySource, category: String) {
-        viewModelScope.launch {
-            mutableUiState.update { it.setLoading(true) as GalleryUiState }
+        fetchJob?.cancel()
+        fetchJob = viewModelScope.launch {
+            mutableUiState.update {
+                it.copy(isLoading = true, images = emptyList(), error = null)
+            }
             try {
                 val images = galleryRepository.getImages(source, category)
                 mutableUiState.update { it.copy(isLoading = false, images = images) }
