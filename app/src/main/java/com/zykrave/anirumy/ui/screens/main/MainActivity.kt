@@ -72,7 +72,6 @@ import com.zykrave.anirumy.core.ui.common.navigation.NavActionManager
 import com.zykrave.anirumy.core.ui.common.navigation.Navigator
 import com.zykrave.anirumy.core.ui.common.navigation.rememberNavigationState
 import com.zykrave.anirumy.core.ui.theme.AniHyouTheme
-import com.zykrave.anirumy.core.ui.composables.SakuraPetalsOverlay
 import com.zykrave.anirumy.core.ui.composables.common.UpdateDialog
 import com.zykrave.anirumy.ui.screens.main.composables.MainBottomNavBar
 import com.zykrave.anirumy.ui.screens.main.composables.MainNavigationRail
@@ -170,11 +169,6 @@ class MainActivity : AppCompatActivity() {
                                 }
                             )
                         }
-                        SakuraPetalsOverlay(
-                            modifier = Modifier
-                                .fillMaxSize()
-                                .align(Alignment.TopStart)
-                        )
                     }
                 }
             }
