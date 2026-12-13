@@ -46,7 +46,7 @@ Anirumy is an **unofficial third-party client for [AniList](https://anilist.co)*
 - **Modern UI** — clean, native Material-style design, not a reskinned web view.
 - **Easy to use** — straightforward navigation, nothing bloated or cluttered.
 - **AniList sync** — log in with your AniList account and keep your list synced in real time.
-- **Gallery** — browse images from multiple sources (NekosBest, Waifu.im) with full-quality downloads directly to the device.
+- **Gallery** — browse Nekos.best images and download them in full quality
 - **And more** — actively maintained with more features on the way.
 
 ## 🚀 Features
@@ -58,7 +58,7 @@ Anirumy is an **unofficial third-party client for [AniList](https://anilist.co)*
 - **Calendar** — track airing schedules for your list
 - **Notifications** — stay updated on airing episodes and AniList activity
 - **Gallery** — browse and download full-quality images from multiple sources (NekosBest, Waifu.im)
-- **Custom Theming** — dynamic Material You color theming, dark mode, black AMOLED colors
+- **Custom Theming** — cream light and warm dark themes, custom accent color, AMOLED black
 - **Auto Update Check** — get notified in-app when a new release is available, with changelog and one-tap link to download
 
 ## 📱 Screenshots
