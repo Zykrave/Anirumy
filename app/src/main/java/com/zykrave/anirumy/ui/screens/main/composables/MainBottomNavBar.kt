@@ -99,23 +99,24 @@ fun MainBottomNavBar(
                     .width((indicatorWidth - 12.dp).coerceAtLeast(0.dp))
                     .height(36.dp)
                     .clip(RoundedCornerShape(14.dp))
-                    .background(MaterialTheme.colorScheme.primary)
+                    .background(MaterialTheme.colorScheme.primary.copy(alpha = 0.18f))
             )
 
+            val hazeTint = MaterialTheme.colorScheme.surfaceContainer.copy(alpha = 0.80f)
             NavigationBar(
                 modifier = Modifier
                     .clip(RoundedCornerShape(20.dp))
                     .hazeBlur(
                         input = HazeInput.Sources(hazeState),
                         style = HazeBlurStyle {
-                            backgroundColor(Color(0xFF0E0F1A).copy(alpha = 0.72f))
+                            backgroundColor(hazeTint)
                             blurRadius(20.dp)
                             noiseFactor(0.03f)
                         }
                     )
                     .border(
                         width = 1.dp,
-                        color = Color.White.copy(alpha = 0.08f),
+                        color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.6f),
                         shape = RoundedCornerShape(20.dp)
                     ),
                 containerColor = Color.Transparent
@@ -151,11 +152,11 @@ fun MainBottomNavBar(
                             )
                         },
                         colors = NavigationBarItemDefaults.colors(
-                            selectedIconColor = MaterialTheme.colorScheme.onPrimary,
-                            selectedTextColor = MaterialTheme.colorScheme.onPrimary,
+                            selectedIconColor = MaterialTheme.colorScheme.primary,
+                            selectedTextColor = MaterialTheme.colorScheme.primary,
                             indicatorColor = Color.Transparent,
-                            unselectedIconColor = Color.White.copy(alpha = 0.6f),
-                            unselectedTextColor = Color.White.copy(alpha = 0.6f),
+                            unselectedIconColor = MaterialTheme.colorScheme.onSurfaceVariant,
+                            unselectedTextColor = MaterialTheme.colorScheme.onSurfaceVariant,
                         ),
                         selected = isSelected,
                         onClick = {
