@@ -81,7 +81,7 @@ fun PlainPreference(
         modifier = modifier
             .padding(horizontal = 12.dp, vertical = 4.dp)
             .clip(RoundedCornerShape(16.dp))
-            .background(Color(0xFF1C1D2C))
+            .background(MaterialTheme.colorScheme.surfaceContainer)
             .clickable(enabled = enabled, onClick = onClick)
             .fillMaxWidth(),
         horizontalArrangement = Arrangement.SpaceBetween,
@@ -97,7 +97,7 @@ fun PlainPreference(
                         .padding(iconPadding)
                         .size(40.dp)
                         .background(
-                            color = Color(0xFF2A2B3D),
+                            color = MaterialTheme.colorScheme.surfaceContainerHigh,
                             shape = RoundedCornerShape(12.dp)
                         ),
                     contentAlignment = Alignment.Center
@@ -115,7 +115,7 @@ fun PlainPreference(
                         .padding(iconPadding)
                         .size(40.dp)
                         .background(
-                            color = Color(0xFF2A2B3D),
+                            color = MaterialTheme.colorScheme.surfaceContainerHigh,
                             shape = RoundedCornerShape(12.dp)
                         )
                 )
@@ -163,7 +163,7 @@ fun SwitchPreference(
         modifier = modifier
             .padding(horizontal = 12.dp, vertical = 4.dp)
             .clip(RoundedCornerShape(16.dp))
-            .background(Color(0xFF1C1D2C))
+            .background(MaterialTheme.colorScheme.surfaceContainer)
             .clickable {
                 onValueChange(preferenceValue?.not() ?: false)
             }
@@ -182,7 +182,7 @@ fun SwitchPreference(
                         .padding(iconPadding)
                         .size(40.dp)
                         .background(
-                            color = Color(0xFF2A2B3D),
+                            color = MaterialTheme.colorScheme.surfaceContainerHigh,
                             shape = RoundedCornerShape(12.dp)
                         ),
                     contentAlignment = Alignment.Center
@@ -200,7 +200,7 @@ fun SwitchPreference(
                         .padding(iconPadding)
                         .size(40.dp)
                         .background(
-                            color = Color(0xFF2A2B3D),
+                            color = MaterialTheme.colorScheme.surfaceContainerHigh,
                             shape = RoundedCornerShape(12.dp)
                         )
                 )
@@ -253,7 +253,7 @@ fun <T> ListPreference(
         modifier = modifier
             .padding(horizontal = 12.dp, vertical = 4.dp)
             .clip(RoundedCornerShape(16.dp))
-            .background(Color(0xFF1C1D2C))
+            .background(MaterialTheme.colorScheme.surfaceContainer)
             .clickable { openDialog = true }
             .fillMaxWidth(),
         horizontalArrangement = Arrangement.Start,
@@ -265,7 +265,7 @@ fun <T> ListPreference(
                     .padding(8.dp)
                     .size(40.dp)
                     .background(
-                        color = Color(0xFF2A2B3D),
+                        color = MaterialTheme.colorScheme.surfaceContainerHigh,
                         shape = RoundedCornerShape(12.dp)
                     ),
                 contentAlignment = Alignment.Center
@@ -283,7 +283,7 @@ fun <T> ListPreference(
                     .padding(8.dp)
                     .size(40.dp)
                     .background(
-                        color = Color(0xFF2A2B3D),
+                        color = MaterialTheme.colorScheme.surfaceContainerHigh,
                         shape = RoundedCornerShape(12.dp)
                     )
             )

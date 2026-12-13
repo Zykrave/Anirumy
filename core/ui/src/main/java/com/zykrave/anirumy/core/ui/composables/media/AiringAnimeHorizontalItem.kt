@@ -64,7 +64,7 @@ fun AiringAnimeHorizontalItem(
                 spotColor = Color.Black.copy(alpha = 0.4f)
             )
             .clip(RoundedCornerShape(14.dp))
-            .background(Color(0xFF1C1D2C))
+            .background(MaterialTheme.colorScheme.surfaceContainer)
             .background(
                 Brush.verticalGradient(
                     colors = listOf(

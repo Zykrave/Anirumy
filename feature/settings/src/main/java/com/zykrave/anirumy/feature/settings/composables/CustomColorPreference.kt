@@ -42,7 +42,7 @@ fun CustomColorPreference(
         modifier = modifier
             .padding(horizontal = 12.dp, vertical = 4.dp)
             .clip(RoundedCornerShape(16.dp))
-            .background(Color(0xFF1C1D2C))
+            .background(MaterialTheme.colorScheme.surfaceContainer)
             .clickable { openDialog = true }
             .fillMaxWidth(),
         horizontalArrangement = Arrangement.Start,
@@ -53,7 +53,7 @@ fun CustomColorPreference(
                 .padding(8.dp)
                 .size(40.dp)
                 .background(
-                    color = Color(0xFF2A2B3D),
+                    color = MaterialTheme.colorScheme.surfaceContainerHigh,
                     shape = RoundedCornerShape(12.dp)
                 )
         )

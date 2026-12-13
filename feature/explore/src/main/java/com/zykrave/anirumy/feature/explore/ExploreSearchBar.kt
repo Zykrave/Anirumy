@@ -176,7 +176,7 @@ private fun ExploreSearchBarContent(
                 .fillMaxWidth()
                 .height(56.dp)
                 .clip(RoundedCornerShape(22.dp))
-                .background(Color(0xFF1C1D2C))
+                .background(MaterialTheme.colorScheme.surfaceContainer)
                 .border(
                     width = 1.dp,
                     color = MaterialTheme.colorScheme.primary.copy(alpha = 0.4f),

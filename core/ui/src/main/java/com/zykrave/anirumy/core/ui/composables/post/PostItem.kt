@@ -56,7 +56,7 @@ fun PostItem(
                 spotColor = Color.Black.copy(alpha = 0.4f)
             )
             .clip(RoundedCornerShape(14.dp))
-            .background(Color(0xFF1C1D2C))
+            .background(MaterialTheme.colorScheme.surfaceContainer)
             .clickable(onClick = onClick)
     ) {
         // Glass Sheen Overlay
@@ -131,7 +131,7 @@ fun PostItemPlaceholder(
                 spotColor = Color.Black.copy(alpha = 0.4f)
             )
             .clip(RoundedCornerShape(14.dp))
-            .background(Color(0xFF1C1D2C))
+            .background(MaterialTheme.colorScheme.surfaceContainer)
     ) {
         // Glass Sheen Overlay
         Box(

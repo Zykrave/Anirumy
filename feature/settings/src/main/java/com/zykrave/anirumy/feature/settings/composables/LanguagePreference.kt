@@ -28,7 +28,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.res.painterResource
@@ -58,7 +57,7 @@ fun LanguagePreference(
         modifier = modifier
             .padding(horizontal = 12.dp, vertical = 4.dp)
             .clip(RoundedCornerShape(16.dp))
-            .background(Color(0xFF1C1D2C))
+            .background(MaterialTheme.colorScheme.surfaceContainer)
             .clickable { openDialog = true }
             .fillMaxWidth(),
         horizontalArrangement = Arrangement.Start,
@@ -69,7 +68,7 @@ fun LanguagePreference(
                 .padding(8.dp)
                 .size(40.dp)
                 .background(
-                    color = Color(0xFF2A2B3D),
+                    color = MaterialTheme.colorScheme.surfaceContainerHigh,
                     shape = RoundedCornerShape(12.dp)
                 ),
             contentAlignment = Alignment.Center
