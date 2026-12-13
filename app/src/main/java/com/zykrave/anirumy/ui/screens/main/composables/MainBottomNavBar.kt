@@ -45,6 +45,7 @@ import com.zykrave.anirumy.core.ui.common.BottomDestination
 import com.zykrave.anirumy.core.ui.common.BottomDestination.Companion.testTag
 import com.zykrave.anirumy.core.ui.common.LocalNavActionManager
 import com.zykrave.anirumy.core.ui.common.navigation.Route
+import com.zykrave.anirumy.core.ui.composables.BrushStroke
 
 @OptIn(ExperimentalComposeUiApi::class)
 @Composable
@@ -95,10 +96,10 @@ fun MainBottomNavBar(
             Box(
                 modifier = Modifier
                     .align(Alignment.TopStart)
-                    .offset(x = indicatorOffset + 6.dp, y = 10.dp)
-                    .width((indicatorWidth - 12.dp).coerceAtLeast(0.dp))
-                    .height(36.dp)
-                    .clip(RoundedCornerShape(14.dp))
+                    .offset(x = indicatorOffset + 2.dp, y = 6.dp)
+                    .width((indicatorWidth - 4.dp).coerceAtLeast(0.dp))
+                    .height(62.dp)
+                    .clip(RoundedCornerShape(16.dp))
                     .background(MaterialTheme.colorScheme.primary.copy(alpha = 0.18f))
             )
 
@@ -176,6 +177,17 @@ fun MainBottomNavBar(
                     )
                 }
             }
+
+            BrushStroke(
+                modifier = Modifier
+                    .align(Alignment.TopStart)
+                    .offset(
+                        x = indicatorOffset + (indicatorWidth - 32.dp) / 2,
+                        y = 70.dp
+                    )
+                    .width(32.dp)
+                    .height(6.dp)
+            )
         }
     }
 }
