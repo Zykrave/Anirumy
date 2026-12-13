@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.foundation.lazy.grid.LazyGridScope
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -196,7 +197,7 @@ internal fun LazyGridScope.favoritesItems(
                                     spotColor = Color.Black.copy(alpha = 0.4f)
                                 )
                                 .clip(RoundedCornerShape(14.dp))
-                                .background(Color(0xFF1C1D2C))
+                                .background(MaterialTheme.colorScheme.surfaceContainer)
                                 .longPressDraggableHandle()
                                 .clickable { onStudioClick(item.id) }
                         ) {
@@ -235,7 +236,7 @@ internal fun LazyGridScope.favoritesItems(
                                 spotColor = Color.Black.copy(alpha = 0.4f)
                             )
                             .clip(RoundedCornerShape(14.dp))
-                            .background(Color(0xFF1C1D2C))
+                            .background(MaterialTheme.colorScheme.surfaceContainer)
                             .clickable { onStudioClick(item.id) }
                     ) {
                         // Glass Sheen Overlay
@@ -275,7 +276,7 @@ internal fun LazyGridScope.favoritesItems(
                                 spotColor = Color.Black.copy(alpha = 0.4f)
                             )
                             .clip(RoundedCornerShape(14.dp))
-                            .background(Color(0xFF1C1D2C))
+                            .background(MaterialTheme.colorScheme.surfaceContainer)
                             .defaultPlaceholder(visible = true),
                     ) {
                         // Glass Sheen Overlay

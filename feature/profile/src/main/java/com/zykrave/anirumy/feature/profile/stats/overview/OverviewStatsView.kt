@@ -75,7 +75,7 @@ fun OverviewStatsView(
                     .weight(1f)
                     .padding(4.dp)
                     .clip(RoundedCornerShape(16.dp))
-                    .background(Color(0xFF1C1D2C))
+                    .background(MaterialTheme.colorScheme.surfaceContainer)
                     .padding(vertical = 12.dp)
             ) {
                 TextSubtitleVertical(
@@ -90,7 +90,7 @@ fun OverviewStatsView(
                     .weight(1f)
                     .padding(4.dp)
                     .clip(RoundedCornerShape(16.dp))
-                    .background(Color(0xFF1C1D2C))
+                    .background(MaterialTheme.colorScheme.surfaceContainer)
                     .padding(vertical = 12.dp)
             ) {
                 TextSubtitleVertical(
@@ -106,7 +106,7 @@ fun OverviewStatsView(
                     .weight(1f)
                     .padding(4.dp)
                     .clip(RoundedCornerShape(16.dp))
-                    .background(Color(0xFF1C1D2C))
+                    .background(MaterialTheme.colorScheme.surfaceContainer)
                     .padding(vertical = 12.dp)
             ) {
                 TextSubtitleVertical(
@@ -129,7 +129,7 @@ fun OverviewStatsView(
                     .weight(1f)
                     .padding(4.dp)
                     .clip(RoundedCornerShape(16.dp))
-                    .background(Color(0xFF1C1D2C))
+                    .background(MaterialTheme.colorScheme.surfaceContainer)
                     .padding(vertical = 12.dp)
             ) {
                 TextSubtitleVertical(
@@ -145,7 +145,7 @@ fun OverviewStatsView(
                     .weight(1f)
                     .padding(4.dp)
                     .clip(RoundedCornerShape(16.dp))
-                    .background(Color(0xFF1C1D2C))
+                    .background(MaterialTheme.colorScheme.surfaceContainer)
                     .padding(vertical = 12.dp)
             ) {
                 TextSubtitleVertical(
@@ -160,7 +160,7 @@ fun OverviewStatsView(
                     .weight(1f)
                     .padding(4.dp)
                     .clip(RoundedCornerShape(16.dp))
-                    .background(Color(0xFF1C1D2C))
+                    .background(MaterialTheme.colorScheme.surfaceContainer)
                     .padding(vertical = 12.dp)
             ) {
                 TextSubtitleVertical(
@@ -211,7 +211,7 @@ fun OverviewStatsView(
                 .fillMaxWidth()
                 .padding(horizontal = 16.dp)
                 .clip(RoundedCornerShape(16.dp))
-                .background(Color(0xFF1C1D2C))
+                .background(MaterialTheme.colorScheme.surfaceContainer)
         ) {
             GenreDonutChart(
                 donutSegments = donutSegments,

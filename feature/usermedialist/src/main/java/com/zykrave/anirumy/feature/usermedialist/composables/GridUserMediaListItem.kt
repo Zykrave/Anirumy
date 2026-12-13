@@ -17,6 +17,7 @@ import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -77,7 +78,7 @@ fun GridUserMediaListItem(
                 spotColor = Color.Black.copy(alpha = 0.4f)
             )
             .clip(RoundedCornerShape(14.dp))
-            .background(Color(0xFF1C1D2C))
+            .background(MaterialTheme.colorScheme.surfaceContainer)
             .combinedClickable(onLongClick = onLongClick, onClick = onClick),
     ) {
         // Glass Sheen Overlay
