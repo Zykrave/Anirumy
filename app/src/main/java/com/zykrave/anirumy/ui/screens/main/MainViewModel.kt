@@ -45,7 +45,7 @@ class MainViewModel(
     val appColorMode = defaultPreferencesRepository.appColorMode
 
     val paletteStyle = defaultPreferencesRepository.colorPalette.map { value ->
-        value?.let { PaletteStyle.valueOf(it) } ?: PaletteStyle.Expressive
+        value?.let { PaletteStyle.valueOf(it) } ?: PaletteStyle.Fidelity
     }
 
     val blurAdultContent = defaultPreferencesRepository.blurAdult

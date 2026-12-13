@@ -20,7 +20,7 @@ data class SettingsUiState(
     val useBlackColors: Boolean = false,
     val appColorMode: AppColorMode? = null,
     val appColor: Color? = null,
-    val colorPaletteStyle: String = PaletteStyle.Expressive.name,
+    val colorPaletteStyle: String = PaletteStyle.Fidelity.name,
     val blurAdultContent: Boolean = true,
     val showLowPriority: Boolean = false,
     val useGeneralListStyle: Boolean? = null,
