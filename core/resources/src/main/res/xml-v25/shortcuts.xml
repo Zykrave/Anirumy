@@ -7,7 +7,7 @@
         android:shortcutShortLabel="@string/search">
         <intent
             android:action="search"
-            android:targetClass="com.axiel7.anihyou.ui.screens.main.MainActivity"
-            android:targetPackage="com.axiel7.anihyou" />
+            android:targetClass="com.zykrave.anirumy.ui.screens.main.MainActivity"
+            android:targetPackage="com.zykrave.anirumy" />
     </shortcut>
 </shortcuts>
