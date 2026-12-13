@@ -62,8 +62,32 @@ fun AniHyouTheme(
         )
     }
 
+    val finalColorScheme = if (darkTheme) {
+        colorScheme.copy(
+            surfaceContainer = Color(0xFF1C1D2C),
+            surfaceContainerHigh = Color(0xFF2A2B3D),
+        )
+    } else {
+        colorScheme.copy(
+            background = Color(0xFFF2EBDD),
+            surface = Color(0xFFF2EBDD),
+            surfaceBright = Color(0xFFFBF8F1),
+            surfaceContainerLowest = Color(0xFFFBF8F1),
+            surfaceContainerLow = Color(0xFFF9F4EA),
+            surfaceContainer = Color(0xFFF9F4EA),
+            surfaceContainerHigh = Color(0xFFF2EBDD),
+            surfaceContainerHighest = Color(0xFFDDD3C2),
+            surfaceDim = Color(0xFFDDD3C2),
+            surfaceVariant = Color(0xFFDDD3C2),
+            outlineVariant = Color(0xFFDDD3C2),
+            onBackground = Color(0xFF1A1714),
+            onSurface = Color(0xFF1A1714),
+            onSurfaceVariant = Color(0xFF6E665B),
+        )
+    }
+
     MaterialExpressiveTheme(
-        colorScheme = colorScheme,
+        colorScheme = finalColorScheme,
         content = content
     )
 }
