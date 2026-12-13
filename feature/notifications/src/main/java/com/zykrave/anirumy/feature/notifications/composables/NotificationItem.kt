@@ -44,12 +44,13 @@ fun NotificationItem(
     onClick: () -> Unit,
     onClickImage: () -> Unit = {},
 ) {
+    val unreadColor = MaterialTheme.colorScheme.primary
     ListItem(
         onClick = onClick,
         modifier = modifier.drawBehind {
             if (isUnread) {
                 drawRect(
-                    color = Color(0xFF8B5CF6),
+                    color = unreadColor,
                     topLeft = Offset.Zero,
                     size = Size(width = 3.dp.toPx(), height = size.height)
                 )

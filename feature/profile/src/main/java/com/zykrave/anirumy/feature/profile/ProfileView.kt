@@ -318,9 +318,9 @@ private fun MainProfileInfo(
                         onClick = { scope.launch { event?.toggleFollow() } },
                         modifier = Modifier.padding(horizontal = 16.dp),
                         colors = ButtonDefaults.outlinedButtonColors(
-                            contentColor = Color(0xFF8B5CF6)
+                            contentColor = MaterialTheme.colorScheme.primary
                         ),
-                        border = BorderStroke(1.dp, Color(0xFF8B5CF6))
+                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary)
                     ) {
                         Text(text = stringResource(R.string.following))
                     }
@@ -329,8 +329,8 @@ private fun MainProfileInfo(
                         onClick = { scope.launch { event?.toggleFollow() } },
                         modifier = Modifier.padding(horizontal = 16.dp),
                         colors = ButtonDefaults.buttonColors(
-                            containerColor = Color(0xFF8B5CF6),
-                            contentColor = Color.White
+                            containerColor = MaterialTheme.colorScheme.primary,
+                            contentColor = MaterialTheme.colorScheme.onPrimary
                         )
                     ) {
                         Text(text = stringResource(R.string.follow))

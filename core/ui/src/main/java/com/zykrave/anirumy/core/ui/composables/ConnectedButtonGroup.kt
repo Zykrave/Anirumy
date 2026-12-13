@@ -53,8 +53,8 @@ fun <T> ConnectedButtonGroup(
                 colors = ToggleButtonDefaults.toggleButtonColors(
                     containerColor = Color(0xFF1C1D2C),
                     contentColor = MaterialTheme.colorScheme.onSurfaceVariant,
-                    checkedContainerColor = Color(0xFF8B5CF6),
-                    checkedContentColor = Color.White
+                    checkedContainerColor = MaterialTheme.colorScheme.primary,
+                    checkedContentColor = MaterialTheme.colorScheme.onPrimary
                 ),
                 shapes = when (index) {
                     0 -> ButtonGroupDefaults.connectedLeadingButtonShapes()

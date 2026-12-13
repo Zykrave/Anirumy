@@ -167,7 +167,7 @@ fun ActivityItem(
                         onClick = onClick,
                         fontSize = 14.sp,
                         iconSize = 20.dp,
-                        tint = Color(0xFF8B5CF6)
+                        tint = MaterialTheme.colorScheme.primary
                     )
                     FavoriteIconButton(
                         modifier = Modifier.width(78.dp),
@@ -176,7 +176,7 @@ fun ActivityItem(
                         onClick = onClickLike,
                         fontSize = 14.sp,
                         iconSize = 20.dp,
-                        tint = Color(0xFF8B5CF6)
+                        tint = MaterialTheme.colorScheme.primary
                     )
                 }
             }
@@ -199,7 +199,7 @@ fun ActivityMenu(
             Icon(
                 painter = painterResource(R.drawable.more_vert_24),
                 contentDescription = stringResource(R.string.show_more),
-                tint = Color(0xFF8B5CF6)
+                tint = MaterialTheme.colorScheme.primary
             )
         }
         DropdownMenuPopup(
