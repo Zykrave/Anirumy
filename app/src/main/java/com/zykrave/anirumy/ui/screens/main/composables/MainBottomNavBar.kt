@@ -37,10 +37,6 @@ import androidx.compose.ui.semantics.testTag
 import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import dev.chrisbanes.haze.HazeState
-import dev.chrisbanes.haze.HazeInput
-import dev.chrisbanes.haze.blur.HazeBlurStyle
-import dev.chrisbanes.haze.blur.hazeBlur
 import com.zykrave.anirumy.core.ui.common.BottomDestination
 import com.zykrave.anirumy.core.ui.common.BottomDestination.Companion.testTag
 import com.zykrave.anirumy.core.ui.common.LocalNavActionManager
@@ -53,7 +49,6 @@ fun MainBottomNavBar(
     currentTopRoute: Route,
     isVisible: Boolean,
     onItemSelected: (Int) -> Unit,
-    hazeState: HazeState,
 ) {
     val navActionManager = LocalNavActionManager.current
     AnimatedVisibility(
@@ -66,6 +61,12 @@ fun MainBottomNavBar(
                 .padding(horizontal = 16.dp)
                 .padding(bottom = 16.dp)
         ) {
+            Box(
+                modifier = Modifier
+                    .matchParentSize()
+                    .clip(RoundedCornerShape(20.dp))
+                    .background(MaterialTheme.colorScheme.surfaceContainer)
+            )
             val density = LocalDensity.current
             val itemBounds = remember {
                 mutableStateListOf<androidx.compose.ui.geometry.Rect>().apply {
@@ -103,18 +104,9 @@ fun MainBottomNavBar(
                     .background(MaterialTheme.colorScheme.primary.copy(alpha = 0.18f))
             )
 
-            val hazeTint = MaterialTheme.colorScheme.surfaceContainer.copy(alpha = 0.80f)
             NavigationBar(
                 modifier = Modifier
                     .clip(RoundedCornerShape(20.dp))
-                    .hazeBlur(
-                        input = HazeInput.Sources(hazeState),
-                        style = HazeBlurStyle {
-                            backgroundColor(hazeTint)
-                            blurRadius(20.dp)
-                            noiseFactor(0.03f)
-                        }
-                    )
                     .border(
                         width = 1.dp,
                         color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.6f),

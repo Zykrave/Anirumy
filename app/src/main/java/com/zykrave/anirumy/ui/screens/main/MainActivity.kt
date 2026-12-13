@@ -40,8 +40,6 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
 import androidx.compose.ui.input.nestedscroll.NestedScrollSource
 import androidx.compose.ui.input.nestedscroll.nestedScroll
-import dev.chrisbanes.haze.hazeSource
-import dev.chrisbanes.haze.rememberHazeState
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.res.stringResource
@@ -234,7 +232,6 @@ fun MainView(
     }
     val navigationState = rememberNavigationState(startKey, BottomDestination.routes)
     val navigator = remember { Navigator(navigationState) }
-    val hazeState = rememberHazeState()
     val isBottomDestination by remember {
         derivedStateOf { navigationState.getCurrentRoute()?.isBottomDestination() == true }
     }
@@ -316,14 +313,12 @@ fun MainView(
                         deepLink = deepLink,
                         homeTab = homeTab,
                         padding = padding,
-                        modifier = Modifier.hazeSource(hazeState),
                     )
                     Box(modifier = Modifier.align(Alignment.BottomCenter)) {
                         MainBottomNavBar(
                             currentTopRoute = navigator.state.topLevelRoute,
                             isVisible = isBottomDestination && isNavBarVisible,
                             onItemSelected = { event?.saveLastTab(it) },
-                            hazeState = hazeState
                         )
                     }
                 }
