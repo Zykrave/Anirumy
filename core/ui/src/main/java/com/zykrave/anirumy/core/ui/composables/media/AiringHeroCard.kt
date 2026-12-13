@@ -26,6 +26,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
@@ -54,8 +55,8 @@ fun AiringHeroCard(
             .background(
                 Brush.horizontalGradient(
                     colors = listOf(
-                        Color(0xFF3B1D8F),
-                        Color(0xFF1E3A8A),
+                        lerp(MaterialTheme.colorScheme.primary, Color.Black, 0.5f),
+                        lerp(MaterialTheme.colorScheme.primary, Color.Black, 0.7f),
                     )
                 )
             )
