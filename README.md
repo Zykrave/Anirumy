@@ -125,3 +125,5 @@ Anirumy is not affiliated with, endorsed by, or connected to AniList in any way.
 <p align="center">Made by <a href="https://github.com/Zykrave">Zykrave</a></p>
 
 ---
+
+<div align="center"> This Project supports palestine 🇵🇸 
